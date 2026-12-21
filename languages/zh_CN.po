@@ -1,0 +1,1332 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sparkling Theme\n"
+"Report-Msgid-Bugs-To: https://colorlib.com/wp/support/\n"
+"POT-Creation-Date: 2026-08-05T12:17:17+00:00\n"
+"PO-Revision-Date: 2016-04-24 10:58+0800\n"
+"Last-Translator: Amos Lee <iwillhappy1314@gmail.com>\n"
+"Language-Team: 神楽坂琴梨(Kagurazaka Kotori) <kotori@kagurazaka.moe>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.7\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Poedit-KeywordsList: "
+"_e;__;esc_attr__;esc_html__;esc_html_e;esc_attr_x:1,2c;_nx:4c,1,2;_n:1,2\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: ..\n"
+
+#. Theme Name of the theme
+#: style.css
+#, fuzzy
+#| msgid "Sparkling Options"
+msgid "Sparkling"
+msgstr "Sparkling 选项"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/sparkling"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Sparkling is a clean, minimal and fully responsive WordPress theme suited to "
+"blogs, news, magazines, business, portfolio and shop sites. It ships a full-"
+"width front page slider, a call-to-action bar, social icon menu, author bio, "
+"popular posts and enhanced category widgets, and four sidebar layouts you "
+"can set globally or per post. Dozens of Customizer options cover colours, "
+"typography, header, footer and layout, with a live preview. Built on "
+"Bootstrap 3, the front end runs on plain JavaScript with no jQuery "
+"dependency of its own. Sparkling is translation ready and ships with over "
+"twenty translations, is WooCommerce ready, and works with bbPress, Contact "
+"Form 7 and Jetpack."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/"
+msgstr ""
+
+#: 404.php:15
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "抱歉！找不到此页面"
+
+#: 404.php:19
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr "这里好像什么都没有，请试试其他超链接或搜索"
+
+#: 404.php:25
+msgid "Recent Posts"
+msgstr "最新文章"
+
+#: 404.php:31
+msgid "Most Used Categories"
+msgstr "常用分类"
+
+#. translators: %1$s: smiley
+#: 404.php:54
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr "请查看文章月度归档 %1$s"
+
+#: 404.php:55 sidebar.php:12
+msgid "Archives"
+msgstr "归档"
+
+#: 404.php:60
+msgid "Tags"
+msgstr "标签"
+
+#: archive.php:42 inc/extras.php:605 index.php:46 search.php:40
+#, fuzzy
+#| msgid "Recent Posts"
+msgid "Newer posts"
+msgstr "最新文章"
+
+#: archive.php:43 inc/extras.php:606 index.php:47 search.php:41
+#, fuzzy
+#| msgid "Slider options"
+msgid "Older posts"
+msgstr "滑块选项"
+
+#. translators: %s: post title
+#: comments.php:38
+#, fuzzy, php-format
+#| msgctxt "comments title"
+#| msgid "One thought on &ldquo;%2$s&rdquo;"
+#| msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgctxt "comments title"
+msgid "One thought to &ldquo;%s&rdquo;"
+msgstr "在 &ldquo;%2$s&rdquo; 上有 %1$s 条评论"
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:42
+#, fuzzy, php-format
+#| msgctxt "comments title"
+#| msgid "One thought on &ldquo;%2$s&rdquo;"
+#| msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgctxt "comments title"
+msgid "%1$s thought to &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts to &ldquo;%2$s&rdquo;"
+msgstr[0] "在 &ldquo;%2$s&rdquo; 上有 %1$s 条评论"
+
+#: comments.php:58 comments.php:82
+msgid "Comment navigation"
+msgstr "评论导航"
+
+#: comments.php:61 comments.php:85
+#, fuzzy
+#| msgid "&larr; Older Comments"
+msgid "Older Comments"
+msgstr "&larr; 较旧的评论"
+
+#: comments.php:62 comments.php:86
+#, fuzzy
+#| msgid "Newer Comments &rarr;"
+msgid "Newer Comments"
+msgstr "较新的评论  &rarr;"
+
+#: comments.php:100
+msgid "Comments are closed."
+msgstr "评论已关闭"
+
+#: functions.php:84
+msgid "Primary Menu"
+msgstr "主菜单"
+
+#: functions.php:85 inc/extras.php:144
+msgid "Footer Links"
+msgstr "底部超链接"
+
+#: functions.php:168
+msgid "Sidebar"
+msgstr "侧边栏"
+
+#: functions.php:180
+msgid "Homepage Widget 1"
+msgstr "首页小工具 1"
+
+#: functions.php:181 functions.php:193 functions.php:205
+msgid "Displays on the Home Page"
+msgstr "在首页显示"
+
+#: functions.php:192
+msgid "Homepage Widget 2"
+msgstr "首页小工具 2"
+
+#: functions.php:204
+msgid "Homepage Widget 3"
+msgstr "首页小工具 3"
+
+#: functions.php:216
+msgid "Footer Widget 1"
+msgstr "底部小工具 1"
+
+#: functions.php:217 functions.php:229 functions.php:241
+msgid "Used for footer widget area"
+msgstr "用于底部小工具"
+
+#: functions.php:228
+msgid "Footer Widget 2"
+msgstr "底部小工具 2"
+
+#: functions.php:240
+msgid "Footer Widget 3"
+msgstr "底部小工具 3"
+
+#: functions.php:303
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: functions.php:310
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#: functions.php:317
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr ""
+
+#: functions.php:472
+#, fuzzy
+#| msgid "Social"
+msgctxt "nav menu location"
+msgid "Social Menu"
+msgstr "社交网站"
+
+#: functions.php:503
+msgid "Right Sidebar"
+msgstr "右边栏"
+
+#: functions.php:504
+msgid "Left Sidebar"
+msgstr "左边栏"
+
+#: functions.php:505
+msgid "No Sidebar"
+msgstr "无侧边栏"
+
+#: functions.php:506
+msgid "Full Width"
+msgstr "全宽"
+
+#: functions.php:692 inc/welcome-screen/class-sparkling-welcome.php:113
+#: inc/welcome-screen/class-sparkling-welcome.php:253
+#: inc/welcome-screen/class-sparkling-welcome.php:294
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: functions.php:700
+msgid "Invalid attachment."
+msgstr ""
+
+#: image.php:25
+msgid "<i class=\"fa fa-chevron-left\"></i> Previous"
+msgstr "<i class=\"fa fa-chevron-left\"></i> 上一筆"
+
+#: image.php:26
+msgid "Next <i class=\"fa fa-chevron-right\"></i>"
+msgstr "下一筆 <i class=\"fa fa-chevron-right\"></i>"
+
+#: image.php:90 template-parts/content-page.php:36
+#: template-parts/content-single.php:51 template-parts/content-video.php:84
+#: template-parts/content.php:77
+msgid "Pages:"
+msgstr "页面:"
+
+#: inc/class-wp-bootstrap-navwalker.php:206
+msgid "Add a menu"
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "Sparkling Options"
+msgstr "Sparkling 选项"
+
+#: inc/customizer.php:41
+msgid "Panel to update sparkling theme options"
+msgstr "更新主题选项的面板"
+
+#: inc/customizer.php:51
+msgid "Content Options"
+msgstr "Sparkling 主题选项"
+
+#: inc/customizer.php:67
+msgid "Show post excerpts?"
+msgstr "显示文章摘要？"
+
+#: inc/customizer.php:84
+msgid "Display Comments on Static Pages?"
+msgstr "在静态页面显示评论？"
+
+#: inc/customizer.php:95
+#, fuzzy
+#| msgid "Slider options"
+msgid "Slider Options"
+msgstr "滑块选项"
+
+#: inc/customizer.php:110
+msgid "Check if you want to enable slider"
+msgstr "显示图片轮播"
+
+#: inc/customizer.php:127
+msgid "Uncheck this option to remove the link from the slides"
+msgstr ""
+
+#: inc/customizer.php:147
+msgid "Slider Category"
+msgstr "图片轮播分类"
+
+#: inc/customizer.php:150
+msgid "Select a category for the featured post slider"
+msgstr "为图片轮播选择文章分类"
+
+#: inc/customizer.php:164
+msgid "Number of slide items"
+msgstr "图片数目"
+
+#: inc/customizer.php:166
+msgid "Enter the number of slide items"
+msgstr "输入图片数目"
+
+#: inc/customizer.php:173
+#, fuzzy
+#| msgid "Layout options"
+msgid "Layout Options"
+msgstr "布局选项"
+
+#: inc/customizer.php:189
+msgid "Website Layout Options"
+msgstr "网站版式选项"
+
+#: inc/customizer.php:192
+msgid "Choose between different layout options to be used as default"
+msgstr "不同的布局选项之间选择要使用的默认"
+
+#: inc/customizer.php:207
+msgid "WooCommerce Page Layout Options"
+msgstr "WooCommerce 页面布局选项"
+
+#: inc/customizer.php:210
+msgid ""
+"Choose between different layout options to be used as default for all "
+"woocommerce pages"
+msgstr "选择 WooCommerce 页面的默认布局"
+
+#: inc/customizer.php:226
+msgid "Element Color"
+msgstr "元素颜色"
+
+#: inc/customizer.php:227 inc/customizer.php:245 inc/customizer.php:319
+#: inc/customizer.php:335 inc/customizer.php:351 inc/customizer.php:367
+#: inc/customizer.php:492 inc/customizer.php:508 inc/customizer.php:552
+#: inc/customizer.php:766 inc/customizer.php:783
+msgid "Default used if no color is selected"
+msgstr "若未选择颜色，则默认值将被使用"
+
+#: inc/customizer.php:244
+msgid "Element color on hover"
+msgstr "鼠标指针浮动于上时的元素颜色"
+
+#: inc/customizer.php:255
+msgid "Action Button"
+msgstr "动作按钮"
+
+#: inc/customizer.php:269
+msgid "Call For Action Text"
+msgstr "动作文字"
+
+#: inc/customizer.php:270
+msgid "Enter the text for call for action section"
+msgstr "输入动作文字"
+
+#: inc/customizer.php:285
+msgid "Call For Action Button Title"
+msgstr "动作按钮标题"
+
+#: inc/customizer.php:287
+msgid "Enter the title for Call For Action button"
+msgstr "输入动作按钮标题"
+
+#: inc/customizer.php:301
+msgid "CFA button link"
+msgstr "动作按钮链接"
+
+#: inc/customizer.php:303
+msgid "Enter the link for Call For Action button"
+msgstr "输入动作按钮链接网址"
+
+#: inc/customizer.php:318
+msgid "Call For Action Text Color"
+msgstr "动作按钮文字颜色"
+
+#: inc/customizer.php:334
+msgid "Call For Action Background Color"
+msgstr "动作按钮背景颜色"
+
+#: inc/customizer.php:350
+msgid "Call For Action Button Border Color"
+msgstr "动作按钮边框颜色"
+
+#: inc/customizer.php:366
+msgid "Call For Action Button Text Color"
+msgstr "动作按钮文字颜色"
+
+#: inc/customizer.php:376
+msgid "Typography"
+msgstr "字体"
+
+#: inc/customizer.php:400
+msgid "Main Body Text"
+msgstr "主要文字颜色"
+
+#: inc/customizer.php:401
+msgid "Used in p tags"
+msgstr "用于<p>标签中"
+
+#: inc/customizer.php:458
+msgid "Font Subset"
+msgstr ""
+
+#: inc/customizer.php:460
+msgid "Enter the Google fonts subset"
+msgstr ""
+
+#: inc/customizer.php:475
+msgid "Heading Color"
+msgstr "标题颜色"
+
+#: inc/customizer.php:476
+msgid "Color for all headings (h1-h6)"
+msgstr "标题颜色 (h1-h6)"
+
+#: inc/customizer.php:491
+msgid "Link Color"
+msgstr "链接颜色"
+
+#: inc/customizer.php:507
+msgid "Link:hover Color"
+msgstr "链接颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:517
+msgid "Header"
+msgstr "顶部"
+
+#: inc/customizer.php:533
+msgid "Sticky Header"
+msgstr "固定页头"
+
+#: inc/customizer.php:534
+msgid "Check to show fixed header"
+msgstr "选中显示固定的头"
+
+#: inc/customizer.php:551
+msgid "Top nav background color"
+msgstr "顶部导航条背景颜色"
+
+#: inc/customizer.php:567
+msgid "Top nav item color"
+msgstr "顶部导航条项目颜色"
+
+#: inc/customizer.php:568
+msgid "Link color"
+msgstr "链接颜色"
+
+#: inc/customizer.php:584
+msgid "Top nav item hover color"
+msgstr "顶部导航条项目颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:585
+msgid "Link:hover color"
+msgstr "链接颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:601
+msgid "Top nav dropdown background color"
+msgstr "顶部导航条下拉菜单背景颜色"
+
+#: inc/customizer.php:602 inc/customizer.php:653
+msgid "Background of dropdown item hover color"
+msgstr "下拉菜单项目背景颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:618
+msgid "Top nav dropdown item color"
+msgstr "顶部导航条下拉菜单项目颜色"
+
+#: inc/customizer.php:619
+msgid "Dropdown item color"
+msgstr "下拉菜单项目颜色"
+
+#: inc/customizer.php:635
+msgid "Top nav dropdown item hover color"
+msgstr "顶部导航条下拉菜单项目颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:636
+msgid "Dropdown item hover color"
+msgstr "下拉菜单项目颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:652
+msgid "Top nav dropdown item background hover color"
+msgstr "顶部导航条下拉菜单项目背景颜色（鼠标指针浮动）"
+
+#: inc/customizer.php:662
+msgid "Footer"
+msgstr "底部"
+
+#: inc/customizer.php:677
+msgid "Footer widget area background color"
+msgstr "底部小工具背景颜色"
+
+#: inc/customizer.php:693
+msgid "Footer background color"
+msgstr "底部背景颜色"
+
+#: inc/customizer.php:709
+msgid "Footer text color"
+msgstr "底部文字颜色"
+
+#: inc/customizer.php:725
+msgid "Footer link color"
+msgstr "底部链接颜色"
+
+#: inc/customizer.php:740
+msgid "Footer information"
+msgstr "底部信息"
+
+#: inc/customizer.php:741
+msgid "Copyright text in footer"
+msgstr "底部版权宣告文字"
+
+#: inc/customizer.php:750
+msgid "Social"
+msgstr "社交网站"
+
+#: inc/customizer.php:765
+msgid "Social icon color"
+msgstr "社交网站图标颜色"
+
+#: inc/customizer.php:782
+msgid "Footer social icon color"
+msgstr "底部社交网站图标颜色"
+
+#: inc/customizer.php:799
+msgid "Footer Social Icons"
+msgstr "底部社交网站图标"
+
+#: inc/customizer.php:800
+msgid "Check to show social icons in footer"
+msgstr "选中在页脚显示社会图标"
+
+#: inc/customizer.php:819
+msgid "Enable Academicons"
+msgstr ""
+
+#: inc/customizer.php:820
+msgid "Toggle this to ON to enable the usage of Academicons"
+msgstr ""
+
+#: inc/customizer.php:830
+#, fuzzy
+#| msgid "Archives"
+msgid "Archive Pages"
+msgstr "归档"
+
+#: inc/customizer.php:846
+msgid "Tag Page Title"
+msgstr ""
+
+#. translators: %s: tag name
+#: inc/customizer.php:849
+#, php-format
+msgid ""
+"The headline for your tag pages. You can use %s as a placeholder for the "
+"tag. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:864
+#, fuzzy
+#| msgid "Categories"
+msgid "Category Page Title"
+msgstr "分类目录"
+
+#. translators: %s: category name
+#: inc/customizer.php:867
+#, php-format
+msgid ""
+"The headline for your category pages. You can use %s as a placeholder for "
+"the category. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:882
+msgid "Author Page Title"
+msgstr ""
+
+#. translators: %s: author name
+#: inc/customizer.php:885
+#, php-format
+msgid ""
+"The headline for your author pages. You can use %s as a placeholder for the "
+"author's name. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:900
+msgid "Year Page Title"
+msgstr ""
+
+#. translators: %s: year
+#: inc/customizer.php:903
+#, php-format
+msgid ""
+"The headline for your year pages. You can use %s as a placeholder for the "
+"year. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:918
+msgid "Month Page Title"
+msgstr ""
+
+#. translators: %s: month
+#: inc/customizer.php:921
+#, php-format
+msgid ""
+"The headline for your month pages. You can use %s as a placeholder for the "
+"month. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:936
+msgid "Day Page Title"
+msgstr ""
+
+#. translators: %s: day
+#: inc/customizer.php:939
+#, php-format
+msgid ""
+"The headline for your day pages. You can use %s as a placeholder for the "
+"day. Leave empty for default."
+msgstr ""
+
+#: inc/extras.php:66
+msgid ""
+"This post is password protected. To view it please enter your password below:"
+msgstr "这是一篇受密码保护的文章，请输入密码后查看："
+
+#: inc/extras.php:67
+msgid "Password:"
+msgstr "密码:"
+
+#: inc/extras.php:70
+msgid "Submit"
+msgstr "提交"
+
+#. translators: 1: Colorlib link, 2: WordPress link
+#: inc/extras.php:284
+#, php-format
+msgid "Theme by %1$s Powered by %2$s"
+msgstr "Theme by %1$s Powered by %2$s"
+
+#: inc/extras.php:489
+msgid "Support and Documentation"
+msgstr "帮助与支持文档"
+
+#: inc/extras.php:498
+msgid "Sparkling Documentation"
+msgstr "Sparkling 文档"
+
+#: inc/extras.php:500
+msgid ""
+"The best way to contact us with <b>support questions</b> and <b>bug reports</"
+"b> is via"
+msgstr "最好的联系我们的方式是通过<b>支持问题</b>和<b>报告bug</b>"
+
+#: inc/extras.php:501
+msgid "Colorlib support forum"
+msgstr "Colorlib 支持论坛"
+
+#: inc/extras.php:503
+msgid "If you like this theme, I'd appreciate any of the following:"
+msgstr "感谢你对这个主题的喜爱，请..."
+
+#: inc/extras.php:507 inc/extras.php:508
+msgid "Rate this Theme"
+msgstr "为这个主题评分"
+
+#: inc/extras.php:511
+msgid "Like on Facebook"
+msgstr "在Facebook上赞我们"
+
+#: inc/extras.php:514
+msgid "Follow on Twitter"
+msgstr "在Twitter上关注我們"
+
+#: inc/metaboxes.php:16
+msgid ""
+"Select layout for this specific Page only ( Note: This setting only reflects "
+"if page Template is set as Default Template and Blog Type Templates.)"
+msgstr ""
+"给特定页面选择布局（注意：该设定只有在模板设为默认模板或博客类型的模板才会显"
+"示）"
+
+#: inc/metaboxes.php:22
+msgid "Select layout for this specific Post only"
+msgstr "给该文章选择页面布局"
+
+#: inc/metaboxes.php:30
+msgid "Select layout for this specific Product only"
+msgstr "给该产品选择页面布局"
+
+#: inc/metaboxes.php:67
+msgid "Default"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:122
+msgid "No page titled \"Homepage\" was found."
+msgstr ""
+
+#. translators: 1: opening anchor tag, 2: closing anchor tag
+#: inc/welcome-screen/class-sparkling-welcome.php:188
+#, php-format
+msgid ""
+"Welcome! Thank you for choosing Sparkling! To fully take advantage of the "
+"best our theme can offer please make sure you visit our %1$swelcome page%2$s."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:190
+msgid "Get started with Sparkling"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:237
+#: inc/welcome-screen/sections/actions-required.php:157
+msgid "Hooray! There are no required actions for you right now."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:485
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:500
+msgid "Welcome to Sparkling! - Version "
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:503
+msgid ""
+"Sparkling is now installed and ready to use! Get ready to build something "
+"beautiful. We hope you enjoy it! We want to make sure you have the best "
+"experience using Sparkling and that is why we gathered here all the "
+"necessary information for you. We hope you will enjoy using Sparkling, as "
+"much as we enjoy creating great products."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:510
+msgid "Getting Started"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:512
+msgid "Recommended Plugins"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:514
+#: inc/welcome-screen/sections/support.php:25
+msgid "Changelog"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:516
+msgid "Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:65
+#: inc/welcome-screen/sections/actions-required.php:127
+#, fuzzy
+#| msgid "Instagram"
+msgid "Install"
+msgstr "Instagram"
+
+#: inc/welcome-screen/sections/actions-required.php:69
+#: inc/welcome-screen/sections/actions-required.php:131
+#: inc/welcome-screen/sections/recommended-plugins.php:55
+msgid "Activate"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:73
+#: inc/welcome-screen/sections/actions-required.php:135
+#: inc/welcome-screen/sections/recommended-plugins.php:59
+msgid "Deactivate"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:103
+msgid ""
+"Hooray! There are no required actions for you right now. But you can make "
+"your theme more powerful with next actions: "
+msgstr ""
+
+#: inc/welcome-screen/sections/changelog.php:21
+msgid "The changelog file could not be found."
+msgstr ""
+
+#: inc/welcome-screen/sections/changelog.php:29
+msgid "The changelog file could not be read."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:19
+msgid "Step 1 - Implement recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:20
+msgid ""
+"We've compiled a list of steps for you, to take make sure the experience "
+"you'll have using one of our products is very easy to follow."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:23
+msgid "No recommended actions left to perform"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:26
+msgid "Check recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:34
+#, fuzzy
+#| msgid "Support and Documentation"
+msgid "Step 2 - Check our documentation"
+msgstr "帮助与支持文档"
+
+#: inc/welcome-screen/sections/getting-started.php:35
+msgid ""
+"Even if you're a long-time WordPress user, we still believe you should give "
+"our documentation a very quick Read."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:38
+#, fuzzy
+#| msgid "Support and Documentation"
+msgid "Full documentation"
+msgstr "帮助与支持文档"
+
+#: inc/welcome-screen/sections/getting-started.php:43
+msgid "Step 3 - Customize everything"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:44
+msgid ""
+"Using the WordPress Customizer you can easily customize every aspect of the "
+"theme."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:46
+msgid "Go to Customizer"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:25
+msgid "Recommended plugins list"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:51
+msgid "Install Now"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:89
+msgid "Active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:98
+msgid "More Details"
+msgstr ""
+
+#. translators: %s: plugin author name
+#: inc/welcome-screen/sections/recommended-plugins.php:108
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:115
+msgid "Version:"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:120
+msgid "Installed and active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:122
+msgid "Installed, not active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:124
+msgid "Not installed"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:5
+#: inc/welcome-screen/sections/support.php:10
+msgid "Contact Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:7
+msgid ""
+"We offer excellent support through our advanced ticketing system. Make sure "
+"to register your purchase before contacting support!"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:15
+#, fuzzy
+#| msgid "Sparkling Documentation"
+msgid "Documentation"
+msgstr "Sparkling 文档"
+
+#: inc/welcome-screen/sections/support.php:17
+msgid ""
+"This is the place to go to reference different aspects of the theme. Our "
+"online documentation is an incredible resource for learning the ins and outs "
+"of using Sparkling."
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:20
+#, fuzzy
+#| msgid "Support and Documentation"
+msgid "See our full documentation"
+msgstr "帮助与支持文档"
+
+#: inc/welcome-screen/sections/support.php:27
+msgid ""
+"Want to get the gist on the latest theme changes? Just consult our changelog "
+"below to get a taste of the recent fixes and features implemented."
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:30
+msgid "See changelog"
+msgstr ""
+
+#: inc/widgets/class-sparkling-categories.php:13
+#: inc/widgets/class-sparkling-categories.php:15
+msgid "Sparkling Categories"
+msgstr "Sparkling 分类目录"
+
+#: inc/widgets/class-sparkling-categories.php:19
+#: inc/widgets/class-sparkling-categories.php:95
+msgid "Categories"
+msgstr "分类目录"
+
+#: inc/widgets/class-sparkling-categories.php:106
+#: inc/widgets/class-sparkling-social-widget.php:58
+msgid "Title "
+msgstr "标题"
+
+#: inc/widgets/class-sparkling-categories.php:114
+msgid "Limit Categories "
+msgstr "最多显示分类目录数"
+
+#: inc/widgets/class-sparkling-categories.php:131
+msgid "Enable Posts Count"
+msgstr "启用文章计数"
+
+#: inc/widgets/class-sparkling-popular-posts.php:13
+#: inc/widgets/class-sparkling-popular-posts.php:15
+msgid "Sparkling Popular Posts Widget"
+msgstr "Sparkling 热门文章小工具"
+
+#: inc/widgets/class-sparkling-popular-posts.php:33
+#: inc/widgets/class-sparkling-popular-posts.php:138
+msgid "Popular Posts"
+msgstr "热门文章"
+
+#: inc/widgets/class-sparkling-popular-posts.php:155
+msgid "Title"
+msgstr "标题"
+
+#: inc/widgets/class-sparkling-popular-posts.php:163
+msgid "Limit Posts Number"
+msgstr "最多显示文章数"
+
+#: inc/widgets/class-sparkling-popular-posts.php:172
+msgid "Default Image"
+msgstr ""
+
+#: inc/widgets/class-sparkling-popular-posts.php:180
+msgid "No media selected"
+msgstr ""
+
+#: inc/widgets/class-sparkling-popular-posts.php:188
+msgctxt "label for button in the media widget"
+msgid "Add Media"
+msgstr ""
+
+#: inc/widgets/class-sparkling-popular-posts.php:191
+#, fuzzy
+#| msgid "Remove"
+msgctxt ""
+"label for button in the media widget; should preferably not be longer than "
+"~13 characters long"
+msgid "Remove Media"
+msgstr "删除"
+
+#: inc/widgets/class-sparkling-social-widget.php:13
+#: inc/widgets/class-sparkling-social-widget.php:15
+msgid "Sparkling Social Widget"
+msgstr "Sparkling 社交网络小工具"
+
+#: inc/widgets/class-sparkling-social-widget.php:20
+#: inc/widgets/class-sparkling-social-widget.php:54
+msgid "Follow us"
+msgstr "关注我们"
+
+#. Template Name of the theme
+msgid "Full-width(no sidebar)"
+msgstr ""
+
+#. translators: %s: search query
+#: search.php:20
+#, php-format
+msgid "Search Results for: %s"
+msgstr "%s 的搜索结果："
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "搜索："
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search&hellip;"
+msgstr "搜索&hellip;"
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Search for:"
+msgstr "搜索："
+
+#: searchform.php:14
+msgctxt "submit button"
+msgid "Search"
+msgstr "搜索"
+
+#: sidebar.php:24
+msgid "Meta"
+msgstr "元数据"
+
+#: template-parts/content-none.php:12
+msgid "Nothing Found"
+msgstr "找不到任何东西"
+
+#. translators: %1$s: URL of the new post screen
+#: template-parts/content-none.php:28
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "准备好发表你的第一篇文章了吗？ <a href=\"%1$s\">按这里开始</a>"
+
+#: template-parts/content-none.php:35
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr "抱歉，没有符合的搜索结果，请尝试其他的关键词"
+
+#: template-parts/content-none.php:41
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr "我们找不到你想要的东西，或许你可以尝试搜索下"
+
+#. translators: %s: Name of current post
+#: template-parts/content-page.php:56 template-parts/content-single.php:34
+#: template-parts/content-video.php:49 template-parts/content.php:42
+#, fuzzy, php-format
+#| msgid "Edit"
+msgid "Edit %s"
+msgstr "编辑"
+
+#. translators: used between list items, there is a space after the comma
+#: template-parts/content-single.php:22
+msgid ", "
+msgstr ", "
+
+#: template-parts/content-video.php:41 template-parts/content.php:34
+msgid "Leave a comment"
+msgstr "评论"
+
+#: template-parts/content-video.php:41 template-parts/content.php:34
+msgid "1 Comment"
+msgstr "1 条评论"
+
+#: template-parts/content-video.php:41 template-parts/content.php:34
+msgid "% Comments"
+msgstr "% 条评论"
+
+#: template-parts/content-video.php:65 template-parts/content-video.php:74
+#: template-parts/content-video.php:77 template-parts/content.php:58
+#: template-parts/content.php:67 template-parts/content.php:70
+msgid "Read More"
+msgstr "继续阅读"
+
+#, php-format
+#~ msgid "Author: %s"
+#~ msgstr "作者：%s"
+
+#, php-format
+#~ msgid "Day: %s"
+#~ msgstr "日: %s"
+
+#, php-format
+#~ msgid "Month: %s"
+#~ msgstr "月: %s"
+
+#, php-format
+#~ msgid "Year: %s"
+#~ msgstr "年: %s"
+
+#~ msgid "Asides"
+#~ msgstr "边栏"
+
+#~ msgid "Galleries"
+#~ msgstr "相册"
+
+#~ msgid "Images"
+#~ msgstr "图片"
+
+#~ msgid "Videos"
+#~ msgstr "视频"
+
+#~ msgid "Quotes"
+#~ msgstr "引语"
+
+#~ msgid "Links"
+#~ msgstr "链接"
+
+#~ msgid "Statuses"
+#~ msgstr "状态"
+
+#~ msgid "Audios"
+#~ msgstr "音频"
+
+#~ msgid "Chats"
+#~ msgstr "聊天"
+
+#, php-format
+#~ msgid " %1$s"
+#~ msgstr " %1$s"
+
+#~ msgid "Other"
+#~ msgstr "其他"
+
+#~ msgid "Custom CSS"
+#~ msgstr "自定义CSS"
+
+#~ msgid "Additional CSS"
+#~ msgstr "附加CSS"
+
+#~ msgid "Posts navigation"
+#~ msgstr "文章导航"
+
+#~ msgid "<i class=\"fa fa-chevron-left\"></i> Older posts"
+#~ msgstr "<i class=\"fa fa-chevron-left\"></i> 较旧的文章"
+
+#~ msgid "Newer posts <i class=\"fa fa-chevron-right\"></i>"
+#~ msgstr "较新的文章 <i class=\"fa fa-chevron-right\"></i>"
+
+#~ msgid "Post navigation"
+#~ msgstr "文章导航"
+
+#~ msgid "Page %s"
+#~ msgstr "Page %s"
+
+#~ msgid "One"
+#~ msgstr "1"
+
+#~ msgid "Two"
+#~ msgstr "2"
+
+#~ msgid "Three"
+#~ msgstr "3"
+
+#~ msgid "Four"
+#~ msgstr "4"
+
+#~ msgid "Five"
+#~ msgstr "5"
+
+#~ msgid "French Toast"
+#~ msgstr "French Toast"
+
+#~ msgid "Pancake"
+#~ msgstr "Pancake"
+
+#~ msgid "Omelette"
+#~ msgstr "Omelette"
+
+#~ msgid "Crepe"
+#~ msgstr "Crepe"
+
+#~ msgid "Waffle"
+#~ msgstr "Waffle"
+
+#~ msgid "Main"
+#~ msgstr "主要"
+
+#~ msgid "Do You want to display image slider on the Home Page?"
+#~ msgstr "是否在首页显示图片轮播？"
+
+#~ msgid "Choose between Left and Right sidebar options to be used as default"
+#~ msgstr "Choose between Left and Right sidebar options to be used as default"
+
+#~ msgid "Element color"
+#~ msgstr "元素颜色"
+
+#~ msgid "Custom Favicon"
+#~ msgstr "自定义 Favicon"
+
+#~ msgid ""
+#~ "Upload a 32px x 32px PNG/GIF image that will represent your websites "
+#~ "favicon"
+#~ msgstr "为网站上传 Favicon（32像素x32像素，PNG或GIF）"
+
+#~ msgid "Used in P tags"
+#~ msgstr "用于<p>标签中"
+
+#, fuzzy
+#~ msgid "Show/Hide social icons in footer"
+#~ msgstr "底部社交网站图标颜色"
+
+#~ msgid "Add full URL for your social network profiles"
+#~ msgstr "请输入您社交网站页面的完整地址"
+
+#~ msgid "Facebook"
+#~ msgstr "Facebook"
+
+#~ msgid "Twitter"
+#~ msgstr "Twitter"
+
+#~ msgid "Google+"
+#~ msgstr "Google+"
+
+#~ msgid "Youtube"
+#~ msgstr "Youtube"
+
+#~ msgid "Vimeo"
+#~ msgstr "Vimeo"
+
+#~ msgid "LinkedIn"
+#~ msgstr "LinkedIn"
+
+#~ msgid "Pinterest"
+#~ msgstr "Pinterest"
+
+#~ msgid "RSS Feed"
+#~ msgstr "RSS Feed"
+
+#~ msgid "Tumblr"
+#~ msgstr "Tumblr"
+
+#~ msgid "Flickr"
+#~ msgstr "Flickr"
+
+#~ msgid "Dribbble"
+#~ msgstr "Dribbble"
+
+#~ msgid "Skype"
+#~ msgstr "Skype"
+
+#~ msgid "Foursquare"
+#~ msgstr "Foursquare"
+
+#~ msgid "SoundCloud"
+#~ msgstr "SoundCloud"
+
+#~ msgid "GitHub"
+#~ msgstr "GitHub"
+
+#~ msgid "Spotify"
+#~ msgstr "Spotify"
+
+#~ msgid "Theme Options"
+#~ msgstr "Sparkling 主题选项"
+
+#~ msgid "Click OK to reset. Any theme settings will be lost!"
+#~ msgstr "按下确定重设，目前所有的设置将会被清除"
+
+#~ msgid "Default options restored."
+#~ msgstr "恢復成預設值"
+
+#~ msgid "Options saved."
+#~ msgstr "已儲存"
+
+#~ msgid "No file chosen"
+#~ msgstr "未选择文件"
+
+#~ msgid "Upload"
+#~ msgstr "上传"
+
+#~ msgid "Upgrade your version of WordPress for full media support."
+#~ msgstr "升級你的 WordPress 來獲得完整媒體支援"
+
+#~ msgid "View File"
+#~ msgstr "查看文件"
+
+#~ msgid "No Repeat"
+#~ msgstr "不重复"
+
+#~ msgid "Repeat Horizontally"
+#~ msgstr "水平重复"
+
+#~ msgid "Repeat Vertically"
+#~ msgstr "垂直重复"
+
+#~ msgid "Repeat All"
+#~ msgstr "重复"
+
+#~ msgid "Top Left"
+#~ msgstr "Top Left"
+
+#~ msgid "Top Center"
+#~ msgstr "Top Center"
+
+#~ msgid "Top Right"
+#~ msgstr "Top Right"
+
+#~ msgid "Middle Left"
+#~ msgstr "Middle Left"
+
+#~ msgid "Middle Center"
+#~ msgstr "Middle Center"
+
+#~ msgid "Middle Right"
+#~ msgstr "Middle Right"
+
+#~ msgid "Bottom Left"
+#~ msgstr "Bottom Left"
+
+#~ msgid "Bottom Center"
+#~ msgstr "Bottom Center"
+
+#~ msgid "Bottom Right"
+#~ msgstr "Bottom Right"
+
+#~ msgid "Scroll Normally"
+#~ msgstr "滚动"
+
+#~ msgid "Fixed in Place"
+#~ msgstr "固定位置"
+
+#~ msgid "Normal"
+#~ msgstr "正常"
+
+#~ msgid "Italic"
+#~ msgstr "斜体"
+
+#~ msgid "Bold"
+#~ msgstr "粗体"
+
+#~ msgid "Bold Italic"
+#~ msgstr "粗斜体"
+
+#~ msgid "Follow us on "
+#~ msgstr "关注我们的"
+
+#~ msgid "Search..."
+#~ msgstr "搜索..."

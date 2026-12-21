@@ -1,0 +1,154 @@
+/*
+Customizer control styles for Sparkling.
+
+Ported out of the bundled Epsilon framework when it was removed in 2.6.0, so the
+on/off toggles and their help tooltips keep the exact appearance they had.
+Loaded only on the Customizer controls screen.
+*/
+
+.wp-admin .checkbox_switch {
+	display: inline-block;
+	width: 100%;
+	margin-bottom: 15px;
+}
+
+.customize-control-title.onoffswitch_label {
+	width: 71%;
+}
+
+.onoffswitch_label {
+	display: inline-block;
+	vertical-align: top;
+	margin-right: 21px;
+	margin-top: -1px;
+}
+
+.onoffswitch {
+	position: relative;
+	width: 52px;
+	display: inline-block;
+	float: right;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+/* Visually hidden but focusable: the checkbox is the control. */
+.onoffswitch-checkbox {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+	opacity: 0;
+}
+
+.onoffswitch-label {
+	display: block;
+	overflow: hidden;
+	cursor: pointer;
+	height: 22px;
+	padding: 0;
+	line-height: 19px;
+	transition: background-color 0.2s ease-in;
+	border-radius: 30px;
+	background-color: #c4c4c4;
+	box-shadow: inset 0 2px 1px rgba(0, 0, 0, .11);
+}
+
+.onoffswitch-label:before {
+	content: "";
+	display: block;
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	position: absolute;
+	top: 2px;
+	bottom: 0;
+	right: 32px;
+	background-color: #fff;
+	box-shadow: 0 0 3px rgba(0, 0, 0, .1);
+	border-radius: 10px;
+	transition: all 0.2s ease-in 0s;
+}
+
+.onoffswitch-label:after {
+	content: "OFF";
+	display: block;
+	color: #fff;
+	position: absolute;
+	top: 2px;
+	bottom: 2px;
+	right: 6px;
+	font-size: 11px;
+	font-family: Arial, sans-serif;
+}
+
+.onoffswitch-checkbox:checked + .onoffswitch-label {
+	background-color: #3caf0e;
+}
+
+.onoffswitch-checkbox:checked + .onoffswitch-label,
+.onoffswitch-checkbox:checked + .onoffswitch-label:before {
+	border-color: #3caf0e;
+}
+
+.onoffswitch-checkbox:checked + .onoffswitch-label:before {
+	right: 2px;
+}
+
+.onoffswitch-checkbox:checked + .onoffswitch-label:after {
+	content: "ON";
+	display: block;
+	color: #fff;
+	position: absolute;
+	top: 2px;
+	bottom: 2px;
+	right: 27px;
+	font-size: 11px;
+	font-family: Arial, sans-serif;
+}
+
+/* Keyboard focus, which the original switch styling did not surface at all. */
+.onoffswitch-checkbox:focus-visible + .onoffswitch-label {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+/* The description sits under the switch, as core controls show theirs. */
+.checkbox_switch .customize-control-description {
+	display: block;
+	clear: both;
+}
+
+/* Typography: the size, font and weight selects share a row of settings. */
+#customize-control-sparkling-main_body_typography-size select,
+#customize-control-sparkling-main_body_typography-face select,
+#customize-control-sparkling-main_body_typography-style select {
+	width: 60%;
+}
+
+/*
+ * Link sections (Sparkling_Customize_Link_Section): look like core's section
+ * titles, with an "opens elsewhere" icon instead of the arrow.
+ */
+.sparkling-link-section .accordion-section-title a {
+	display: block;
+	padding: 10px 30px 11px 14px;
+	color: #50575e;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.55;
+	text-decoration: none;
+}
+
+.sparkling-link-section .accordion-section-title a:hover,
+.sparkling-link-section .accordion-section-title a:focus {
+	background: #f6f7f7;
+	color: #2271b1;
+}
+
+#customize-theme-controls .sparkling-link-section .accordion-section-title::after {
+	content: "\f504";
+	content: "\f504" / "";
+}

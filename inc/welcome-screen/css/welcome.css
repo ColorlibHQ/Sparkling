@@ -1,0 +1,23 @@
+/* ----------------------------------------------------------------------------
+ * Appearance > About Sparkling
+ * ------------------------------------------------------------------------- */
+
+/* Logo */
+.wp-badge.epsilon-welcome-logo {
+	color: #fff;
+	background-image: url("../img/logo.png");
+	background-position: center center;
+	background-size: 70%;
+	background-repeat: no-repeat;
+}
+
+/* Proper positioning of the icons */
+.epsilon-wrap i.dashicons {
+	margin-right: 15px;
+	position: relative;
+	top: 3px;
+}
+
+.about-wrap.epsilon-wrap img {
+	border: 0 none;
+}

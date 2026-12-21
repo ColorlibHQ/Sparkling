@@ -1,0 +1,1363 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Sparkling Theme\n"
+"Report-Msgid-Bugs-To: https://colorlib.com/wp/support/\n"
+"POT-Creation-Date: 2026-08-05T12:17:17+00:00\n"
+"PO-Revision-Date: 2017-05-02 13:51+0200\n"
+"Last-Translator: Aigars Silkalns <a.silkalns@gmail.com>\n"
+"Language-Team: colorlib <info@colorlib.com>\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.11\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: "
+"_e;__;esc_attr__;esc_html__;esc_html_e;esc_attr_x:1,2c;_nx:4c,1,2;_n:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: ..\n"
+
+#. Theme Name of the theme
+#: style.css
+#, fuzzy
+#| msgid "Sparkling Options"
+msgid "Sparkling"
+msgstr "Opzioni Sparkling"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/sparkling"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Sparkling is a clean, minimal and fully responsive WordPress theme suited to "
+"blogs, news, magazines, business, portfolio and shop sites. It ships a full-"
+"width front page slider, a call-to-action bar, social icon menu, author bio, "
+"popular posts and enhanced category widgets, and four sidebar layouts you "
+"can set globally or per post. Dozens of Customizer options cover colours, "
+"typography, header, footer and layout, with a live preview. Built on "
+"Bootstrap 3, the front end runs on plain JavaScript with no jQuery "
+"dependency of its own. Sparkling is translation ready and ships with over "
+"twenty translations, is WooCommerce ready, and works with bbPress, Contact "
+"Form 7 and Jetpack."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/"
+msgstr ""
+
+#: 404.php:15
+msgid "Oops! That page can&rsquo;t be found."
+msgstr "Oops! La pagina non può essere trovata."
+
+#: 404.php:19
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr ""
+"Sembra che non sia stato trovato nulla in questa posizione. Puoi provare uno "
+"dei link seguenti o una ricerca?"
+
+#: 404.php:25
+msgid "Recent Posts"
+msgstr "Articoli Recenti"
+
+#: 404.php:31
+msgid "Most Used Categories"
+msgstr "Categorie più popolari"
+
+#. translators: %1$s: smiley
+#: 404.php:54
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr "Prova a guardare negli archivi mensili. %1$s"
+
+#: 404.php:55 sidebar.php:12
+msgid "Archives"
+msgstr "Archivi"
+
+#: 404.php:60
+msgid "Tags"
+msgstr "Tags"
+
+#: archive.php:42 inc/extras.php:605 index.php:46 search.php:40
+#, fuzzy
+#| msgid "Recent Posts"
+msgid "Newer posts"
+msgstr "Articoli Recenti"
+
+#: archive.php:43 inc/extras.php:606 index.php:47 search.php:41
+#, fuzzy
+#| msgid "Slider options"
+msgid "Older posts"
+msgstr "Opzioni dello slider"
+
+#. translators: %s: post title
+#: comments.php:38
+#, fuzzy, php-format
+#| msgctxt "comments title"
+#| msgid "One thought on &ldquo;%2$s&rdquo;"
+#| msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgctxt "comments title"
+msgid "One thought to &ldquo;%s&rdquo;"
+msgstr "Una opinione su &ldquo;%2$s&rdquo;"
+
+#. translators: 1: number of comments, 2: post title
+#: comments.php:42
+#, fuzzy, php-format
+#| msgctxt "comments title"
+#| msgid "One thought on &ldquo;%2$s&rdquo;"
+#| msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgctxt "comments title"
+msgid "%1$s thought to &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts to &ldquo;%2$s&rdquo;"
+msgstr[0] "Una opinione su &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s opinioni su &ldquo;%2$s&rdquo;"
+
+#: comments.php:58 comments.php:82
+msgid "Comment navigation"
+msgstr "Navigazione commento"
+
+#: comments.php:61 comments.php:85
+#, fuzzy
+#| msgid "&larr; Older Comments"
+msgid "Older Comments"
+msgstr "&larr; Commenti più vecchi"
+
+#: comments.php:62 comments.php:86
+#, fuzzy
+#| msgid "Newer Comments &rarr;"
+msgid "Newer Comments"
+msgstr "Commenti più recenti &rarr;"
+
+#: comments.php:100
+msgid "Comments are closed."
+msgstr "I commenti sono stati chiusi."
+
+#: functions.php:84
+msgid "Primary Menu"
+msgstr "Menu principale"
+
+#: functions.php:85 inc/extras.php:144
+msgid "Footer Links"
+msgstr "Link nel footer"
+
+#: functions.php:168
+msgid "Sidebar"
+msgstr "Barra laterale"
+
+#: functions.php:180
+msgid "Homepage Widget 1"
+msgstr "Widget Prima Pagina 1"
+
+#: functions.php:181 functions.php:193 functions.php:205
+msgid "Displays on the Home Page"
+msgstr "Mostra sulla prima pagina"
+
+#: functions.php:192
+msgid "Homepage Widget 2"
+msgstr "Widget Prima Pagina 2"
+
+#: functions.php:204
+msgid "Homepage Widget 3"
+msgstr "Widget Prima Pagina 3"
+
+#: functions.php:216
+msgid "Footer Widget 1"
+msgstr "Widget Piè di Pagina 1"
+
+#: functions.php:217 functions.php:229 functions.php:241
+msgid "Used for footer widget area"
+msgstr "Usato per l'area widget nel footer"
+
+#: functions.php:228
+msgid "Footer Widget 2"
+msgstr "Widget Piè di Pagina 2"
+
+#: functions.php:240
+msgid "Footer Widget 3"
+msgstr "Widget Piè di Pagina 3"
+
+#: functions.php:303
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: functions.php:310
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#: functions.php:317
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr ""
+
+#: functions.php:472
+#, fuzzy
+#| msgid "Social"
+msgctxt "nav menu location"
+msgid "Social Menu"
+msgstr "Social"
+
+#: functions.php:503
+msgid "Right Sidebar"
+msgstr "Colonna laterale destra"
+
+#: functions.php:504
+msgid "Left Sidebar"
+msgstr "Colonna laterale sinistra"
+
+#: functions.php:505
+msgid "No Sidebar"
+msgstr "Nessuna colonna laterale"
+
+#: functions.php:506
+msgid "Full Width"
+msgstr "Intera Larghezza"
+
+#: functions.php:692 inc/welcome-screen/class-sparkling-welcome.php:113
+#: inc/welcome-screen/class-sparkling-welcome.php:253
+#: inc/welcome-screen/class-sparkling-welcome.php:294
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: functions.php:700
+msgid "Invalid attachment."
+msgstr ""
+
+#: image.php:25
+msgid "<i class=\"fa fa-chevron-left\"></i> Previous"
+msgstr "<i class=\"fa fa-chevron-left\"></i> Precedente"
+
+#: image.php:26
+msgid "Next <i class=\"fa fa-chevron-right\"></i>"
+msgstr "Successivo <i class=\"fa fa-chevron-right\"></i>"
+
+#: image.php:90 template-parts/content-page.php:36
+#: template-parts/content-single.php:51 template-parts/content-video.php:84
+#: template-parts/content.php:77
+msgid "Pages:"
+msgstr "Pagine:"
+
+#: inc/class-wp-bootstrap-navwalker.php:206
+msgid "Add a menu"
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "Sparkling Options"
+msgstr "Opzioni Sparkling"
+
+#: inc/customizer.php:41
+msgid "Panel to update sparkling theme options"
+msgstr "Pannello per l'aggiornamento delle impostazioni del tema sparkling"
+
+#: inc/customizer.php:51
+msgid "Content Options"
+msgstr "Opzioni del contenuto"
+
+#: inc/customizer.php:67
+msgid "Show post excerpts?"
+msgstr "Mostrare un estratto degli articoli?"
+
+#: inc/customizer.php:84
+msgid "Display Comments on Static Pages?"
+msgstr "Mostrare Commenti sulle Pagine Statiche?"
+
+#: inc/customizer.php:95
+#, fuzzy
+#| msgid "Slider options"
+msgid "Slider Options"
+msgstr "Opzioni dello slider"
+
+#: inc/customizer.php:110
+msgid "Check if you want to enable slider"
+msgstr "Seleziona se vuoi abilitare lo slider"
+
+#: inc/customizer.php:127
+msgid "Uncheck this option to remove the link from the slides"
+msgstr ""
+
+#: inc/customizer.php:147
+msgid "Slider Category"
+msgstr "Categoria slider"
+
+#: inc/customizer.php:150
+msgid "Select a category for the featured post slider"
+msgstr "Seleziona una categoria di post in evidenza per lo slider"
+
+#: inc/customizer.php:164
+msgid "Number of slide items"
+msgstr "Numero di slide"
+
+#: inc/customizer.php:166
+msgid "Enter the number of slide items"
+msgstr "Inserisci il numero di slide"
+
+#: inc/customizer.php:173
+#, fuzzy
+#| msgid "Layout options"
+msgid "Layout Options"
+msgstr "Opzioni layout"
+
+#: inc/customizer.php:189
+msgid "Website Layout Options"
+msgstr "Opzioni layout sito web"
+
+#: inc/customizer.php:192
+msgid "Choose between different layout options to be used as default"
+msgstr ""
+"Scegli tra le diverse opzioni di layout quella da utilizzare per default"
+
+#: inc/customizer.php:207
+#, fuzzy
+#| msgid "Website Layout Options"
+msgid "WooCommerce Page Layout Options"
+msgstr "Opzioni layout sito web"
+
+#: inc/customizer.php:210
+#, fuzzy
+#| msgid "Choose between different layout options to be used as default"
+msgid ""
+"Choose between different layout options to be used as default for all "
+"woocommerce pages"
+msgstr ""
+"Scegli tra le diverse opzioni di layout quella da utilizzare per default"
+
+#: inc/customizer.php:226
+msgid "Element Color"
+msgstr "Colore dell'elemento"
+
+#: inc/customizer.php:227 inc/customizer.php:245 inc/customizer.php:319
+#: inc/customizer.php:335 inc/customizer.php:351 inc/customizer.php:367
+#: inc/customizer.php:492 inc/customizer.php:508 inc/customizer.php:552
+#: inc/customizer.php:766 inc/customizer.php:783
+msgid "Default used if no color is selected"
+msgstr "Valore predefinito usato se nessun colore è selezionato"
+
+#: inc/customizer.php:244
+msgid "Element color on hover"
+msgstr "Colore elemento all'hover"
+
+#: inc/customizer.php:255
+msgid "Action Button"
+msgstr "Action Button"
+
+#: inc/customizer.php:269
+msgid "Call For Action Text"
+msgstr "Testo Call For Action"
+
+#: inc/customizer.php:270
+msgid "Enter the text for call for action section"
+msgstr "Inserisci il testo per la sezione Call For Action"
+
+#: inc/customizer.php:285
+msgid "Call For Action Button Title"
+msgstr "Titolo pulsante Call For Action"
+
+#: inc/customizer.php:287
+msgid "Enter the title for Call For Action button"
+msgstr "Inserisci il titolo per il pulsante Call For Action"
+
+#: inc/customizer.php:301
+msgid "CFA button link"
+msgstr "CFA link pulsante"
+
+#: inc/customizer.php:303
+msgid "Enter the link for Call For Action button"
+msgstr "Inserisci il link per il pulsante Call For Action"
+
+#: inc/customizer.php:318
+msgid "Call For Action Text Color"
+msgstr "Colore del testo Call For Action"
+
+#: inc/customizer.php:334
+msgid "Call For Action Background Color"
+msgstr "Colore di sfondo Call For Action"
+
+#: inc/customizer.php:350
+msgid "Call For Action Button Border Color"
+msgstr "Colore del bordo del pulsante Call For Action"
+
+#: inc/customizer.php:366
+msgid "Call For Action Button Text Color"
+msgstr "Colore del testo del pulsante Call For Action"
+
+#: inc/customizer.php:376
+msgid "Typography"
+msgstr "Tipografia"
+
+#: inc/customizer.php:400
+msgid "Main Body Text"
+msgstr "Testo del corpo principale"
+
+#: inc/customizer.php:401
+msgid "Used in p tags"
+msgstr "Usato nei tag P"
+
+#: inc/customizer.php:458
+msgid "Font Subset"
+msgstr ""
+
+#: inc/customizer.php:460
+msgid "Enter the Google fonts subset"
+msgstr ""
+
+#: inc/customizer.php:475
+msgid "Heading Color"
+msgstr "Colore intestazioni"
+
+#: inc/customizer.php:476
+msgid "Color for all headings (h1-h6)"
+msgstr "Colore per tutte le intestazioni (h1-h6)"
+
+#: inc/customizer.php:491
+msgid "Link Color"
+msgstr "Colore del link"
+
+#: inc/customizer.php:507
+msgid "Link:hover Color"
+msgstr "Colore del link:hover"
+
+#: inc/customizer.php:517
+msgid "Header"
+msgstr "Testata"
+
+#: inc/customizer.php:533
+#, fuzzy
+#| msgid "Header"
+msgid "Sticky Header"
+msgstr "Testata"
+
+#: inc/customizer.php:534
+msgid "Check to show fixed header"
+msgstr ""
+
+#: inc/customizer.php:551
+msgid "Top nav background color"
+msgstr "Colore di sfondo navigazione principale"
+
+#: inc/customizer.php:567
+msgid "Top nav item color"
+msgstr "Colore singola voce della navigazione principale"
+
+#: inc/customizer.php:568
+msgid "Link color"
+msgstr "Colore del link"
+
+#: inc/customizer.php:584
+msgid "Top nav item hover color"
+msgstr "Colore hover singola voce della navigazione principale"
+
+#: inc/customizer.php:585
+msgid "Link:hover color"
+msgstr "Colore del link:hover"
+
+#: inc/customizer.php:601
+msgid "Top nav dropdown background color"
+msgstr "Colore di sfondo del menu a tendina"
+
+#: inc/customizer.php:602 inc/customizer.php:653
+msgid "Background of dropdown item hover color"
+msgstr "Sfondo della voce in hover del menu a tendina"
+
+#: inc/customizer.php:618
+msgid "Top nav dropdown item color"
+msgstr "Colore voce del menu a tendina della navigazione principale"
+
+#: inc/customizer.php:619
+msgid "Dropdown item color"
+msgstr "Colore voce del menu a tendina"
+
+#: inc/customizer.php:635
+msgid "Top nav dropdown item hover color"
+msgstr "Colore di hover dei menu a tendina della navigazione principale"
+
+#: inc/customizer.php:636
+msgid "Dropdown item hover color"
+msgstr "Colore di hover dei menu a tendina"
+
+#: inc/customizer.php:652
+msgid "Top nav dropdown item background hover color"
+msgstr "Colore di sfondo dei menu a tendina della navigazione principale"
+
+#: inc/customizer.php:662
+msgid "Footer"
+msgstr "Piè di pagina"
+
+#: inc/customizer.php:677
+msgid "Footer widget area background color"
+msgstr "Colore di sfondo del widget a piè di pagina"
+
+#: inc/customizer.php:693
+msgid "Footer background color"
+msgstr "Colore di sfondo del piè di pagina"
+
+#: inc/customizer.php:709
+msgid "Footer text color"
+msgstr "Colore del testo nel piè di pagina"
+
+#: inc/customizer.php:725
+msgid "Footer link color"
+msgstr "Colore dei link del piè di pagina"
+
+#: inc/customizer.php:740
+msgid "Footer information"
+msgstr "Informazioni piè di pagina"
+
+#: inc/customizer.php:741
+msgid "Copyright text in footer"
+msgstr "Testo dei copyright nel piè di pagina"
+
+#: inc/customizer.php:750
+msgid "Social"
+msgstr "Social"
+
+#: inc/customizer.php:765
+msgid "Social icon color"
+msgstr "Colore icone social"
+
+#: inc/customizer.php:782
+msgid "Footer social icon color"
+msgstr "Colore icone social nel piè di pagina"
+
+#: inc/customizer.php:799
+msgid "Footer Social Icons"
+msgstr "Icone Social nel Piè di Pagina"
+
+#: inc/customizer.php:800
+msgid "Check to show social icons in footer"
+msgstr "Spunta per mostrare le icone social nel piè di pagina"
+
+#: inc/customizer.php:819
+msgid "Enable Academicons"
+msgstr ""
+
+#: inc/customizer.php:820
+msgid "Toggle this to ON to enable the usage of Academicons"
+msgstr ""
+
+#: inc/customizer.php:830
+#, fuzzy
+#| msgid "Archives"
+msgid "Archive Pages"
+msgstr "Archivi"
+
+#: inc/customizer.php:846
+msgid "Tag Page Title"
+msgstr ""
+
+#. translators: %s: tag name
+#: inc/customizer.php:849
+#, php-format
+msgid ""
+"The headline for your tag pages. You can use %s as a placeholder for the "
+"tag. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:864
+#, fuzzy
+#| msgid "Categories"
+msgid "Category Page Title"
+msgstr "Categorie"
+
+#. translators: %s: category name
+#: inc/customizer.php:867
+#, php-format
+msgid ""
+"The headline for your category pages. You can use %s as a placeholder for "
+"the category. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:882
+msgid "Author Page Title"
+msgstr ""
+
+#. translators: %s: author name
+#: inc/customizer.php:885
+#, php-format
+msgid ""
+"The headline for your author pages. You can use %s as a placeholder for the "
+"author's name. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:900
+msgid "Year Page Title"
+msgstr ""
+
+#. translators: %s: year
+#: inc/customizer.php:903
+#, php-format
+msgid ""
+"The headline for your year pages. You can use %s as a placeholder for the "
+"year. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:918
+msgid "Month Page Title"
+msgstr ""
+
+#. translators: %s: month
+#: inc/customizer.php:921
+#, php-format
+msgid ""
+"The headline for your month pages. You can use %s as a placeholder for the "
+"month. Leave empty for default."
+msgstr ""
+
+#: inc/customizer.php:936
+msgid "Day Page Title"
+msgstr ""
+
+#. translators: %s: day
+#: inc/customizer.php:939
+#, php-format
+msgid ""
+"The headline for your day pages. You can use %s as a placeholder for the "
+"day. Leave empty for default."
+msgstr ""
+
+#: inc/extras.php:66
+msgid ""
+"This post is password protected. To view it please enter your password below:"
+msgstr ""
+"Questo post è protetto da password. Per vederlo inserire la password di "
+"seguito:"
+
+#: inc/extras.php:67
+msgid "Password:"
+msgstr "Password:"
+
+#: inc/extras.php:70
+msgid "Submit"
+msgstr "Invia"
+
+#. translators: 1: Colorlib link, 2: WordPress link
+#: inc/extras.php:284
+#, php-format
+msgid "Theme by %1$s Powered by %2$s"
+msgstr "Theme by %1$s Powered by %2$s"
+
+#: inc/extras.php:489
+msgid "Support and Documentation"
+msgstr "Supporto e Documentazione"
+
+#: inc/extras.php:498
+msgid "Sparkling Documentation"
+msgstr "Documentazione Sparkling"
+
+#: inc/extras.php:500
+msgid ""
+"The best way to contact us with <b>support questions</b> and <b>bug reports</"
+"b> is via"
+msgstr ""
+"Il modo migliore per contattarci per <b>domande di supporto</b> e "
+"<b>segnalazioni</b> è via"
+
+#: inc/extras.php:501
+msgid "Colorlib support forum"
+msgstr "Forum di supporto Colorlib"
+
+#: inc/extras.php:503
+msgid "If you like this theme, I'd appreciate any of the following:"
+msgstr "Se ti piace questo tema, apprezzeremmo una delle seguenti azioni:"
+
+#: inc/extras.php:507 inc/extras.php:508
+msgid "Rate this Theme"
+msgstr "Vota questo tema"
+
+#: inc/extras.php:511
+msgid "Like on Facebook"
+msgstr "Mi Piace su Facebook"
+
+#: inc/extras.php:514
+msgid "Follow on Twitter"
+msgstr "Seguici su Twitter"
+
+#: inc/metaboxes.php:16
+msgid ""
+"Select layout for this specific Page only ( Note: This setting only reflects "
+"if page Template is set as Default Template and Blog Type Templates.)"
+msgstr ""
+"Seleziona il layout solo per questa Pagina (Nota: questa impostazione si "
+"applica solo se il Template della pagina è impostato su Default Template e "
+"Blog Type.)"
+
+#: inc/metaboxes.php:22
+msgid "Select layout for this specific Post only"
+msgstr "Seleziona il layout per questo specifico Articolo"
+
+#: inc/metaboxes.php:30
+#, fuzzy
+#| msgid "Select layout for this specific Post only"
+msgid "Select layout for this specific Product only"
+msgstr "Seleziona il layout per questo specifico Articolo"
+
+#: inc/metaboxes.php:67
+msgid "Default"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:122
+msgid "No page titled \"Homepage\" was found."
+msgstr ""
+
+#. translators: 1: opening anchor tag, 2: closing anchor tag
+#: inc/welcome-screen/class-sparkling-welcome.php:188
+#, php-format
+msgid ""
+"Welcome! Thank you for choosing Sparkling! To fully take advantage of the "
+"best our theme can offer please make sure you visit our %1$swelcome page%2$s."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:190
+msgid "Get started with Sparkling"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:237
+#: inc/welcome-screen/sections/actions-required.php:157
+msgid "Hooray! There are no required actions for you right now."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:485
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:500
+msgid "Welcome to Sparkling! - Version "
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:503
+msgid ""
+"Sparkling is now installed and ready to use! Get ready to build something "
+"beautiful. We hope you enjoy it! We want to make sure you have the best "
+"experience using Sparkling and that is why we gathered here all the "
+"necessary information for you. We hope you will enjoy using Sparkling, as "
+"much as we enjoy creating great products."
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:510
+msgid "Getting Started"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:512
+msgid "Recommended Plugins"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:514
+#: inc/welcome-screen/sections/support.php:25
+msgid "Changelog"
+msgstr ""
+
+#: inc/welcome-screen/class-sparkling-welcome.php:516
+msgid "Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:65
+#: inc/welcome-screen/sections/actions-required.php:127
+#, fuzzy
+#| msgid "Instagram"
+msgid "Install"
+msgstr "Instagram"
+
+#: inc/welcome-screen/sections/actions-required.php:69
+#: inc/welcome-screen/sections/actions-required.php:131
+#: inc/welcome-screen/sections/recommended-plugins.php:55
+msgid "Activate"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:73
+#: inc/welcome-screen/sections/actions-required.php:135
+#: inc/welcome-screen/sections/recommended-plugins.php:59
+msgid "Deactivate"
+msgstr ""
+
+#: inc/welcome-screen/sections/actions-required.php:103
+msgid ""
+"Hooray! There are no required actions for you right now. But you can make "
+"your theme more powerful with next actions: "
+msgstr ""
+
+#: inc/welcome-screen/sections/changelog.php:21
+msgid "The changelog file could not be found."
+msgstr ""
+
+#: inc/welcome-screen/sections/changelog.php:29
+msgid "The changelog file could not be read."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:19
+msgid "Step 1 - Implement recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:20
+msgid ""
+"We've compiled a list of steps for you, to take make sure the experience "
+"you'll have using one of our products is very easy to follow."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:23
+msgid "No recommended actions left to perform"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:26
+msgid "Check recommended actions"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:34
+#, fuzzy
+#| msgid "Support and Documentation"
+msgid "Step 2 - Check our documentation"
+msgstr "Supporto e Documentazione"
+
+#: inc/welcome-screen/sections/getting-started.php:35
+msgid ""
+"Even if you're a long-time WordPress user, we still believe you should give "
+"our documentation a very quick Read."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:38
+#, fuzzy
+#| msgid "Support and Documentation"
+msgid "Full documentation"
+msgstr "Supporto e Documentazione"
+
+#: inc/welcome-screen/sections/getting-started.php:43
+msgid "Step 3 - Customize everything"
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:44
+msgid ""
+"Using the WordPress Customizer you can easily customize every aspect of the "
+"theme."
+msgstr ""
+
+#: inc/welcome-screen/sections/getting-started.php:46
+msgid "Go to Customizer"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:25
+msgid "Recommended plugins list"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:51
+msgid "Install Now"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:89
+msgid "Active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:98
+msgid "More Details"
+msgstr ""
+
+#. translators: %s: plugin author name
+#: inc/welcome-screen/sections/recommended-plugins.php:108
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:115
+msgid "Version:"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:120
+msgid "Installed and active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:122
+msgid "Installed, not active"
+msgstr ""
+
+#: inc/welcome-screen/sections/recommended-plugins.php:124
+msgid "Not installed"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:5
+#: inc/welcome-screen/sections/support.php:10
+msgid "Contact Support"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:7
+msgid ""
+"We offer excellent support through our advanced ticketing system. Make sure "
+"to register your purchase before contacting support!"
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:15
+#, fuzzy
+#| msgid "Sparkling Documentation"
+msgid "Documentation"
+msgstr "Documentazione Sparkling"
+
+#: inc/welcome-screen/sections/support.php:17
+msgid ""
+"This is the place to go to reference different aspects of the theme. Our "
+"online documentation is an incredible resource for learning the ins and outs "
+"of using Sparkling."
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:20
+#, fuzzy
+#| msgid "Support and Documentation"
+msgid "See our full documentation"
+msgstr "Supporto e Documentazione"
+
+#: inc/welcome-screen/sections/support.php:27
+msgid ""
+"Want to get the gist on the latest theme changes? Just consult our changelog "
+"below to get a taste of the recent fixes and features implemented."
+msgstr ""
+
+#: inc/welcome-screen/sections/support.php:30
+msgid "See changelog"
+msgstr ""
+
+#: inc/widgets/class-sparkling-categories.php:13
+#: inc/widgets/class-sparkling-categories.php:15
+msgid "Sparkling Categories"
+msgstr "Categorie Sparkling"
+
+#: inc/widgets/class-sparkling-categories.php:19
+#: inc/widgets/class-sparkling-categories.php:95
+msgid "Categories"
+msgstr "Categorie"
+
+#: inc/widgets/class-sparkling-categories.php:106
+#: inc/widgets/class-sparkling-social-widget.php:58
+msgid "Title "
+msgstr "Titolo"
+
+#: inc/widgets/class-sparkling-categories.php:114
+msgid "Limit Categories "
+msgstr "Limite categorie"
+
+#: inc/widgets/class-sparkling-categories.php:131
+msgid "Enable Posts Count"
+msgstr "Abilita il conteggio dei post"
+
+#: inc/widgets/class-sparkling-popular-posts.php:13
+#: inc/widgets/class-sparkling-popular-posts.php:15
+msgid "Sparkling Popular Posts Widget"
+msgstr "Widget Sparkling Post più popolari"
+
+#: inc/widgets/class-sparkling-popular-posts.php:33
+#: inc/widgets/class-sparkling-popular-posts.php:138
+msgid "Popular Posts"
+msgstr "Post popolari"
+
+#: inc/widgets/class-sparkling-popular-posts.php:155
+msgid "Title"
+msgstr "Titolo"
+
+#: inc/widgets/class-sparkling-popular-posts.php:163
+msgid "Limit Posts Number"
+msgstr "Limita il numero di post"
+
+#: inc/widgets/class-sparkling-popular-posts.php:172
+msgid "Default Image"
+msgstr ""
+
+#: inc/widgets/class-sparkling-popular-posts.php:180
+msgid "No media selected"
+msgstr ""
+
+#: inc/widgets/class-sparkling-popular-posts.php:188
+msgctxt "label for button in the media widget"
+msgid "Add Media"
+msgstr ""
+
+#: inc/widgets/class-sparkling-popular-posts.php:191
+#, fuzzy
+#| msgid "Remove"
+msgctxt ""
+"label for button in the media widget; should preferably not be longer than "
+"~13 characters long"
+msgid "Remove Media"
+msgstr "Rimuovi"
+
+#: inc/widgets/class-sparkling-social-widget.php:13
+#: inc/widgets/class-sparkling-social-widget.php:15
+msgid "Sparkling Social Widget"
+msgstr "Widget Sparkling Social"
+
+#: inc/widgets/class-sparkling-social-widget.php:20
+#: inc/widgets/class-sparkling-social-widget.php:54
+msgid "Follow us"
+msgstr "Seguici"
+
+#. Template Name of the theme
+msgid "Full-width(no sidebar)"
+msgstr ""
+
+#. translators: %s: search query
+#: search.php:20
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Risultato della ricerca per: %s"
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "Cerca..."
+
+#: searchform.php:12
+msgctxt "placeholder"
+msgid "Search&hellip;"
+msgstr "Cerca nel sito&hellip;"
+
+#: searchform.php:12
+msgctxt "label"
+msgid "Search for:"
+msgstr "Cerca..."
+
+#: searchform.php:14
+msgctxt "submit button"
+msgid "Search"
+msgstr "Cerca"
+
+#: sidebar.php:24
+msgid "Meta"
+msgstr "Meta"
+
+#: template-parts/content-none.php:12
+msgid "Nothing Found"
+msgstr "Nessun risultato"
+
+#. translators: %1$s: URL of the new post screen
+#: template-parts/content-none.php:28
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"Pronto a pubblicare il tuo primo post? <a href=\"%1$s\">Parti da qui</a>."
+
+#: template-parts/content-none.php:35
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Ci dispiace, ma nessun risultato corrisponde ai termini della tua ricerca. "
+"Riprova con parole chiave diverse."
+
+#: template-parts/content-none.php:41
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Sembra che non riusciamo a trovare quello che stai cercando. Forse la "
+"ricerca può aiutare."
+
+#. translators: %s: Name of current post
+#: template-parts/content-page.php:56 template-parts/content-single.php:34
+#: template-parts/content-video.php:49 template-parts/content.php:42
+#, fuzzy, php-format
+#| msgid "Edit"
+msgid "Edit %s"
+msgstr "Modifica"
+
+#. translators: used between list items, there is a space after the comma
+#: template-parts/content-single.php:22
+msgid ", "
+msgstr ","
+
+#: template-parts/content-video.php:41 template-parts/content.php:34
+msgid "Leave a comment"
+msgstr "Lascia un commento"
+
+#: template-parts/content-video.php:41 template-parts/content.php:34
+msgid "1 Comment"
+msgstr "1 commento"
+
+#: template-parts/content-video.php:41 template-parts/content.php:34
+msgid "% Comments"
+msgstr "% commenti"
+
+#: template-parts/content-video.php:65 template-parts/content-video.php:74
+#: template-parts/content-video.php:77 template-parts/content.php:58
+#: template-parts/content.php:67 template-parts/content.php:70
+msgid "Read More"
+msgstr "Approfondisci"
+
+#, php-format
+#~ msgid "Author: %s"
+#~ msgstr "Autore: %s"
+
+#, php-format
+#~ msgid "Day: %s"
+#~ msgstr "Giorno: %s"
+
+#, php-format
+#~ msgid "Month: %s"
+#~ msgstr "Mese: %s"
+
+#, php-format
+#~ msgid "Year: %s"
+#~ msgstr "Anno: %s"
+
+#~ msgid "Asides"
+#~ msgstr "Digressioni"
+
+#~ msgid "Galleries"
+#~ msgstr "Gallerie"
+
+#~ msgid "Images"
+#~ msgstr "Immagini"
+
+#~ msgid "Videos"
+#~ msgstr "Vídeo"
+
+#~ msgid "Quotes"
+#~ msgstr "Citazioni"
+
+#~ msgid "Links"
+#~ msgstr "Link"
+
+#~ msgid "Statuses"
+#~ msgstr "Stati"
+
+#~ msgid "Audios"
+#~ msgstr "Audio"
+
+#~ msgid "Chats"
+#~ msgstr "Chat"
+
+#, php-format
+#~ msgid " %1$s"
+#~ msgstr " %1$s"
+
+#~ msgid "Other"
+#~ msgstr "Altro"
+
+#~ msgid "Custom CSS"
+#~ msgstr "CSS personalizzato"
+
+#~ msgid "Additional CSS"
+#~ msgstr "CSS aggiuntivo"
+
+#, php-format
+#~ msgid "Page %s"
+#~ msgstr "Pagina %s"
+
+#~ msgid "Posts navigation"
+#~ msgstr "Navigazione post"
+
+#~ msgid "<i class=\"fa fa-chevron-left\"></i> Older posts"
+#~ msgstr "<i class=\"fa fa-chevron-left\"></i> Post più vecchi"
+
+#~ msgid "Newer posts <i class=\"fa fa-chevron-right\"></i>"
+#~ msgstr "Post più recenti <i class=\"fa fa-chevron-right\"></i>"
+
+#~ msgid "Post navigation"
+#~ msgstr "Navigazione post"
+
+#~ msgid "One"
+#~ msgstr "Uno"
+
+#~ msgid "Two"
+#~ msgstr "Due"
+
+#~ msgid "Three"
+#~ msgstr "Tre"
+
+#~ msgid "Four"
+#~ msgstr "Quattro"
+
+#~ msgid "Five"
+#~ msgstr "Cinque"
+
+#~ msgid "French Toast"
+#~ msgstr "French Toast"
+
+#~ msgid "Pancake"
+#~ msgstr "Pancake"
+
+#~ msgid "Omelette"
+#~ msgstr "Omelette"
+
+#~ msgid "Crepe"
+#~ msgstr "Crepe"
+
+#~ msgid "Waffle"
+#~ msgstr "Waffle"
+
+#~ msgid "Main"
+#~ msgstr "Principale"
+
+#~ msgid "Do You want to display image slider on the Home Page?"
+#~ msgstr "Vuoi visualizzare uno slider di immagini sulla prima pagina?"
+
+#~ msgid "Choose between Left and Right sidebar options to be used as default"
+#~ msgstr ""
+#~ "Scegli tra colonna laterale sinistra e destra da utilizzare come "
+#~ "impostazione predefinita"
+
+#~ msgid "Element color"
+#~ msgstr "Colore elemento"
+
+#~ msgid "Custom Favicon"
+#~ msgstr "Favicon personalizzata"
+
+#~ msgid ""
+#~ "Upload a 32px x 32px PNG/GIF image that will represent your websites "
+#~ "favicon"
+#~ msgstr ""
+#~ "Carica una immagine PNG/GIF 32x32px che rappresenterà la tua favicon"
+
+#~ msgid "Used in P tags"
+#~ msgstr "Usato nei tag P"
+
+#~ msgid "Show/Hide social icons in footer"
+#~ msgstr "Mostra/Nascondi icone social nel piè di pagina"
+
+#~ msgid "Add full URL for your social network profiles"
+#~ msgstr "Aggiungi l'URL completo per i tuoi profili sui social network"
+
+#~ msgid "Facebook"
+#~ msgstr "Facebook"
+
+#~ msgid "Twitter"
+#~ msgstr "Twitter"
+
+#~ msgid "Google+"
+#~ msgstr "Google+"
+
+#~ msgid "Youtube"
+#~ msgstr "Youtube"
+
+#~ msgid "Vimeo"
+#~ msgstr "Vimeo"
+
+#~ msgid "LinkedIn"
+#~ msgstr "LinkedIn"
+
+#~ msgid "Pinterest"
+#~ msgstr "Pinterest"
+
+#~ msgid "RSS Feed"
+#~ msgstr "RSS Feed"
+
+#~ msgid "Tumblr"
+#~ msgstr "Tumblr"
+
+#~ msgid "Flickr"
+#~ msgstr "Flickr"
+
+#~ msgid "Dribbble"
+#~ msgstr "Dribbble"
+
+#~ msgid "Skype"
+#~ msgstr "Skype"
+
+#~ msgid "Foursquare"
+#~ msgstr "Foursquare"
+
+#~ msgid "SoundCloud"
+#~ msgstr "SoundCloud"
+
+#~ msgid "GitHub"
+#~ msgstr "GitHub"
+
+#~ msgid "Spotify"
+#~ msgstr "Spotify"
+
+#~ msgid "Theme Options"
+#~ msgstr "Opzioni del tema"
+
+#~ msgid "Click OK to reset. Any theme settings will be lost!"
+#~ msgstr ""
+#~ "Fare clic su OK per ripristinare. Tutte le impostazioni del tema andranno "
+#~ "perse!"
+
+#~ msgid "Default options restored."
+#~ msgstr "Le impostazioni predefinite sono state ripristinate."
+
+#~ msgid "Options saved."
+#~ msgstr "Opzioni salvate."
+
+#~ msgid "No file chosen"
+#~ msgstr "Nessun file selezionato."
+
+#~ msgid "Upload"
+#~ msgstr "Carica"
+
+#~ msgid "Upgrade your version of WordPress for full media support."
+#~ msgstr ""
+#~ "Aggiorna la tua versione di WordPress per il pieno supporto dei media."
+
+#~ msgid "View File"
+#~ msgstr "Visualizza file"
+
+#~ msgid "No Repeat"
+#~ msgstr "Non ripetere"
+
+#~ msgid "Repeat Horizontally"
+#~ msgstr "Ripeti orizzontalmente"
+
+#~ msgid "Repeat Vertically"
+#~ msgstr "Ripeti verticalmente"
+
+#~ msgid "Repeat All"
+#~ msgstr "Ripeti"
+
+#~ msgid "Top Left"
+#~ msgstr "In Alto a Sinistra"
+
+#~ msgid "Top Center"
+#~ msgstr "In Alto al Centro"
+
+#~ msgid "Top Right"
+#~ msgstr "In Alto a Destra"
+
+#~ msgid "Middle Left"
+#~ msgstr "Nel Mezzo a Sinistra"
+
+#~ msgid "Middle Center"
+#~ msgstr "Nel Mezzo al Centro"
+
+#~ msgid "Middle Right"
+#~ msgstr "Nel Mezzo a Destra"
+
+#~ msgid "Bottom Left"
+#~ msgstr "In Basso a Sinistra"
+
+#~ msgid "Bottom Center"
+#~ msgstr "In Basso al Centro"
+
+#~ msgid "Bottom Right"
+#~ msgstr "In Basso a Destra"
+
+#~ msgid "Scroll Normally"
+#~ msgstr "Scorri normalmente"
+
+#~ msgid "Fixed in Place"
+#~ msgstr "Fisso sul posto"
+
+#~ msgid "Normal"
+#~ msgstr "Normale"
+
+#~ msgid "Italic"
+#~ msgstr "Corsivo"
+
+#~ msgid "Bold"
+#~ msgstr "Grassetto"
+
+#~ msgid "Bold Italic"
+#~ msgstr "Grassetto Corsivo"
+
+#~ msgid "Follow us on "
+#~ msgstr "Seguici su"
+
+#~ msgid "Search..."
+#~ msgstr "Cerca..."
+
+#~ msgid "Default used if no color is selected."
+#~ msgstr "Valore predefinito usato se nessun colore è selezionato"
