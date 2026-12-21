@@ -2,7 +2,7 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Sparkling 2.7.1\n"
+"Project-Id-Version: Sparkling 2.7.2\n"
 "Report-Msgid-Bugs-To: https://colorlib.com/wp/support/\n"
 "Last-Translator: Colorlib <info@colorlib.com>\n"
 "Language-Team: Colorlib <info@colorlib.com>\n"
@@ -1204,4 +1204,57 @@ msgstr ""
 #: theme.json
 msgctxt "Font family name"
 msgid "Roboto Slab"
+msgstr ""
+
+#: inc/showcase.php:53
+#: inc/showcase.php:92
+msgid "Share your site with Colorlib"
+msgstr ""
+
+#: inc/showcase.php:54
+msgid "Share your site"
+msgstr ""
+
+#: inc/showcase.php:94
+msgid "Show us what you built"
+msgstr ""
+
+#: inc/showcase.php:96
+msgid "Sharing is available for public HTTPS production sites."
+msgstr ""
+
+#: inc/showcase.php:111
+msgid "Sharing is optional. Only the Colorlib team can review your submission. WordPress sends nothing automatically."
+msgstr ""
+
+#: inc/showcase.php:112
+msgid "Website"
+msgstr ""
+
+#: inc/showcase.php:113
+msgid "Theme"
+msgstr ""
+
+#: inc/showcase.php:114
+msgid "Copy the private code and paste it into the Colorlib form to submit your site, check its status or withdraw. Only paste it on updates.colorlib.com."
+msgstr ""
+
+#: inc/showcase.php:115
+msgid "Private code"
+msgstr ""
+
+#: inc/showcase.php:117
+msgid "Copy private code"
+msgstr ""
+
+#: inc/showcase.php:118
+msgid "Copied."
+msgstr ""
+
+#: inc/showcase.php:119
+msgid "Open Colorlib form in a new tab"
+msgstr ""
+
+#: inc/showcase.php:120
+msgid "The code includes your homepage, theme and private credentials for managing your submission. Keep a safe copy before changing your theme, site address or WordPress security keys."
 msgstr ""

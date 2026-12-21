@@ -780,3 +780,5 @@ if ( ! function_exists( 'sparkling_modern_supports' ) ) {
 	}
 	add_action( 'after_setup_theme', 'sparkling_modern_supports', 20 );
 }
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
