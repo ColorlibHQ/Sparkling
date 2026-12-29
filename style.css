@@ -4,9 +4,9 @@ Theme URI: https://colorlib.com/wp/themes/sparkling
 Author: Colorlib
 Author URI: https://colorlib.com/
 Description: Sparkling is a clean, minimal and fully responsive WordPress theme suited to blogs, news, magazines, business, portfolio and shop sites. It ships a full-width front page slider, a call-to-action bar, social icon menu, author bio, popular posts and enhanced category widgets, and four sidebar layouts you can set globally or per post. Dozens of Customizer options cover colours, typography, header, footer and layout, with a live preview. Built on Bootstrap 3, the front end runs on plain JavaScript with no jQuery dependency of its own. Sparkling is translation ready and ships with over twenty translations, is WooCommerce ready, and works with bbPress, Contact Form 7 and Jetpack.
-Version: 2.7.2
+Version: 2.7.4
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -1294,6 +1294,49 @@ button:focus,
     padding: 0;
 }
 
+@media (min-width: 768px) {
+    /* Set by functions.js on a submenu that would open outside the window. */
+    .navbar-nav .dropdown-menu.sparkling-submenu-flip {
+        right: 0;
+        left: auto;
+    }
+
+    .navbar-nav .dropdown-menu .dropdown-menu.sparkling-submenu-flip {
+        right: 100%;
+    }
+
+    /*
+     * Under the sticky header a dropdown longer than the window cannot be
+     * scrolled to, so it scrolls by itself. Not one with submenus: scrolling
+     * would cut off the submenus that open beside it.
+     */
+    .navbar-fixed-top .navbar-nav > li > .dropdown-menu:not(:has(.dropdown-menu)) {
+        max-height: calc(100vh - var(--sparkling-menu-offset, 70px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+}
+
+/*
+ * Let the open menu of the sticky header reach the bottom of the window.
+ * Bootstrap stops it at 340px, or 200px on a small phone held sideways, while
+ * the part of the window below it is smaller or larger than that: the last
+ * items were cut off, or a long menu scrolled in a small box.
+ */
+@media (max-width: 767px) {
+    .navbar-fixed-top .navbar-collapse {
+        max-height: calc(100vh - var(--sparkling-menu-offset, 60px));
+        overscroll-behavior: contain;
+    }
+
+    /* Leaves out the browser's own toolbars, which 100vh does not. */
+    @supports (height: 100dvh) {
+        .navbar-fixed-top .navbar-collapse {
+            max-height: calc(100dvh - var(--sparkling-menu-offset, 60px));
+        }
+    }
+}
+
 .navbar-nav > li {
     padding: 15px;
     color: #F5F7FA;
@@ -1525,6 +1568,18 @@ p.logged-in-as {
 
 #submit {
     font-size: 12px;
+}
+
+/*
+ * Safari on iPhone zooms the page in when a field with text under 16px gets
+ * focus, and stays zoomed in. Only on phones, and only where it is touched.
+ */
+@media (max-width: 767px) and (pointer: coarse) {
+    .form-control,
+    #commentform :is(input:not([type="submit"], [type="checkbox"]), textarea),
+    .post-password-form input[type="password"] {
+        font-size: 16px;
+    }
 }
 
 .comment-navigation,
@@ -2826,25 +2881,18 @@ caption {
     text-decoration: underline;
 }
 
-/* =Elements when no javaScript is present
------------------------------------------------ */
-#submit,
-.tagcloud,
-.comment-reply-link,
-.widget_rss ul,
+/* =Elements functions.js adds Bootstrap classes to
+-----------------------------------------------
+   These were hidden unless <html> had the no-js class, which the theme never
+   removes. A plugin that does remove it took the comment button, the reply
+   links and the tag cloud off the page. :root keeps the old specificity. */
+:root #submit,
+:root .tagcloud,
+:root .comment-reply-link,
+:root .widget_rss ul,
 button[type="submit"],
-.postform,
-table#wp-calendar {
-    display: none;
-}
-
-.no-js #submit,
-.no-js .tagcloud,
-.no-js .comment-reply-link,
-.no-js .widget_rss ul,
-button[type="submit"],
-.no-js .postform,
-.no-js table#wp-calendar {
+:root .postform,
+:root table#wp-calendar {
     display: block;
 }
 
@@ -2884,6 +2932,17 @@ button[type="submit"],
     left: 50%;
     transform: translateX(-50%);
     width: auto;
+}
+
+/* The slide markers are 8px tall; make the area that selects them 24px. */
+.flexslider .flex-control-paging li a {
+    position: relative;
+}
+
+.flexslider .flex-control-paging li a::after {
+    content: "";
+    position: absolute;
+    inset: -8px 0;
 }
 
 /* Front page slider

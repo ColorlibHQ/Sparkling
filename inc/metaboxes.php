@@ -4,6 +4,8 @@
  *
  */
 
+defined( 'ABSPATH' ) || exit;
+
 add_action( 'add_meta_boxes', 'sparkling_add_custom_box' );
 /**
  * Add Meta Boxes.

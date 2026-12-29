@@ -201,12 +201,42 @@
 	}
 
 	/**
+	 * Open a submenu towards the left when it would run off the right edge.
+	 *
+	 * The third level of a menu item near the edge of the screen opened outside
+	 * the window, where it could not be read or clicked.
+	 *
+	 * @param {Element} submenu The submenu, already visible.
+	 */
+	function placeSubmenu( submenu ) {
+		submenu.classList.remove( 'sparkling-submenu-flip' );
+
+		var overflow = submenu.getBoundingClientRect().right - document.documentElement.clientWidth;
+
+		if ( overflow > 0 ) {
+			submenu.classList.add( 'sparkling-submenu-flip' );
+
+			// On a window too narrow for either side, keep the better one.
+			if ( -submenu.getBoundingClientRect().left > overflow ) {
+				submenu.classList.remove( 'sparkling-submenu-flip' );
+			}
+		}
+	}
+
+	/**
 	 * Open or close a menu item's submenu and report it on its toggle button.
 	 *
 	 * @param {Element} item The <li>.
 	 * @param {boolean} open Whether to open it.
 	 */
 	function setSubmenuOpen( item, open ) {
+		var submenu = item.querySelector( ':scope > .dropdown-menu' );
+
+		if ( open && submenu && ! item.classList.contains( 'open' ) ) {
+			item.classList.add( 'open' );
+			placeSubmenu( submenu );
+		}
+
 		item.classList.toggle( 'open', open );
 
 		var toggle = item.querySelector( ':scope > .sparkling-dropdown' );
@@ -348,6 +378,9 @@
 	 * Bootstrap only updates triggers whose data-target is an #id; this one
 	 * targets the .navbar-ex1-collapse class, which child themes rely on.
 	 * Bootstrap announces the change through jQuery events, so listen there.
+	 *
+	 * Bootstrap also sets aria-expanded on the menu itself. It belongs on the
+	 * button only, and is not allowed on a plain <div>, so it is taken off.
 	 */
 	function initMenuToggleState() {
 		var toggle = document.querySelector( '.navbar-toggle[data-target=".navbar-ex1-collapse"]' );
@@ -358,6 +391,63 @@
 
 		window.jQuery( document ).on( 'shown.bs.collapse hidden.bs.collapse', '.navbar-ex1-collapse', function ( event ) {
 			toggle.setAttribute( 'aria-expanded', 'shown' === event.type ? 'true' : 'false' );
+			event.currentTarget.removeAttribute( 'aria-expanded' );
+		} );
+	}
+
+	/**
+	 * Close the open mobile menu with Escape and, under the sticky header, when
+	 * a link in it leads to a section of the same page.
+	 *
+	 * The sticky menu hangs over the page, so it stayed open on top of the
+	 * section the visitor had just asked for. Without the sticky header the
+	 * menu is part of the page and has already scrolled out of the way.
+	 */
+	function initMobileMenuClosing() {
+		var navbar = document.querySelector( '#masthead .navbar' );
+		var menu   = navbar ? navbar.querySelector( '.navbar-ex1-collapse' ) : null;
+		var toggle = navbar ? navbar.querySelector( '.navbar-toggle' ) : null;
+
+		if ( ! menu || ! toggle || ! window.jQuery || ! window.jQuery.fn.collapse ) {
+			return;
+		}
+
+		function isOpen() {
+			// The button is only displayed at the widths where the menu collapses.
+			return menu.classList.contains( 'in' ) && null !== toggle.offsetParent;
+		}
+
+		document.addEventListener( 'keydown', function ( event ) {
+			if ( 'Escape' !== event.key || event.defaultPrevented || ! isOpen() ) {
+				return;
+			}
+
+			// Safari does not focus a tapped button, so focus may be on the body.
+			if ( event.target !== document.body && ! navbar.contains( event.target ) ) {
+				return;
+			}
+
+			window.jQuery( menu ).collapse( 'hide' );
+			toggle.focus();
+		} );
+
+		if ( ! navbar.classList.contains( 'navbar-fixed-top' ) ) {
+			return;
+		}
+
+		menu.addEventListener( 'click', function ( event ) {
+			var link = event.target.closest( 'a[href]' );
+
+			if (
+				link &&
+				isOpen() &&
+				link.hash.length > 1 &&
+				link.origin === window.location.origin &&
+				link.pathname === window.location.pathname &&
+				link.search === window.location.search
+			) {
+				window.jQuery( menu ).collapse( 'hide' );
+			}
 		} );
 	}
 
@@ -371,6 +461,13 @@
 	 * difference of the two heights, so the bar hid the top of the navbar.
 	 * And an anchor -- #comments, a "Skip to main content" target, a menu
 	 * link to a section -- scrolled its target under the navbar.
+	 *
+	 * An open mobile menu hangs over the page and is not part of that height.
+	 * It was counted, so turning the phone with the menu open pushed the page
+	 * down by the height of the menu, and left the gap there once it closed.
+	 *
+	 * --sparkling-menu-offset is where the menus start, measured from the top
+	 * of the window. style.css uses it to end them at the bottom of the window.
 	 */
 	function initStickyHeader() {
 		var navbar = document.querySelector( '.navbar-fixed-top' );
@@ -381,6 +478,8 @@
 		}
 
 		var adminbar = document.getElementById( 'wpadminbar' );
+		var menu     = navbar.querySelector( '.navbar-collapse' );
+		var mobile   = window.matchMedia( '(max-width: 767px)' );
 		var queued   = false;
 
 		function layout() {
@@ -396,8 +495,9 @@
 				navbar.style.top = top + 'px';
 			}
 
-			var navHeight = navbar.offsetHeight;
+			var navHeight = navbar.offsetHeight - ( menu && mobile.matches ? menu.offsetHeight : 0 );
 
+			navbar.style.setProperty( '--sparkling-menu-offset', ( top + navHeight ) + 'px' );
 			header.style.marginBottom = navHeight + 'px';
 			document.documentElement.style.scrollPaddingTop = ( ( barFixed ? top : 0 ) + navHeight ) + 'px';
 		}
@@ -412,6 +512,12 @@
 		layout();
 		window.addEventListener( 'resize', queue );
 
+		// The header also grows by itself, when the web font or the logo arrives
+		// after this first measurement and the site name wraps to a second row.
+		if ( window.ResizeObserver ) {
+			new window.ResizeObserver( queue ).observe( navbar );
+		}
+
 		if ( adminbar ) {
 			window.addEventListener( 'scroll', queue, { passive: true } );
 		}
@@ -422,6 +528,7 @@
 		initScrollToTop();
 		initDropdowns();
 		initMenuToggleState();
+		initMobileMenuClosing();
 		initStickyHeader();
 		window.generateMobileMenu();
 

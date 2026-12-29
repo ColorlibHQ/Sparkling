@@ -5,6 +5,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 $sparkling_changelog_file = get_template_directory() . '/changelog.txt';
 
 ?>

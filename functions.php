@@ -138,28 +138,47 @@ if ( ! function_exists( 'sparkling_setup' ) ) :
 		 * provide it for us.
 		 */
 		add_theme_support( 'title-tag' );
-
-		// Backwards compatibility for Custom CSS
-		$custom_css = of_get_option( 'custom_css' );
-		if ( $custom_css ) {
-			$wp_custom_css_post = wp_get_custom_css_post();
-
-			if ( $wp_custom_css_post ) {
-				$wp_custom_css = $wp_custom_css_post->post_content . $custom_css;
-			} else {
-				$wp_custom_css = $custom_css;
-			}
-
-			wp_update_custom_css_post( $wp_custom_css );
-
-			$options = get_option( 'sparkling' );
-			unset( $options['custom_css'] );
-			update_option( 'sparkling', $options );
-
-		}
 	}
 endif; // sparkling_setup
 add_action( 'after_setup_theme', 'sparkling_setup' );
+
+/**
+ * Keep legacy CSS before Additional CSS, as it appears in wp_head.
+ * The existing front-end fallback stays active until the save succeeds.
+ */
+function sparkling_migrate_custom_css() {
+	$options = get_option( 'sparkling' );
+	$legacy  = is_array( $options ) ? ( $options['custom_css'] ?? false ) : false;
+	if ( ! is_string( $legacy ) || '' === trim( $legacy ) || ! current_user_can( 'edit_theme_options' ) || ! current_user_can( 'edit_css' ) ) {
+		return;
+	}
+
+	// Leave markup and preprocessor-managed styles in their original stores.
+	$css  = trim( $legacy );
+	$post = wp_get_custom_css_post();
+	if ( wp_strip_all_tags( $css ) !== $css ) {
+		return;
+	}
+	if ( $post && ( 'custom_css' !== $post->post_type || 'publish' !== $post->post_status || '' !== $post->post_content_filtered ) ) {
+		return;
+	}
+
+	$core = $post ? $post->post_content : '';
+	if ( $core !== $css && 0 !== strpos( $core, $css . "\n\n" ) ) {
+		$merged = '' === $core ? $css : $css . "\n\n" . $core;
+		$saved  = wp_update_custom_css_post( $merged );
+		if ( ! ( $saved instanceof WP_Post ) || $saved->post_content !== $merged ) {
+			return;
+		}
+	}
+
+	$options = get_option( 'sparkling' );
+	if ( is_array( $options ) && isset( $options['custom_css'] ) && $options['custom_css'] === $legacy ) {
+		unset( $options['custom_css'] );
+		update_option( 'sparkling', $options );
+	}
+}
+add_action( 'admin_init', 'sparkling_migrate_custom_css' );
 
 /**
  * Register widgetized area and update sidebar with default widgets.
@@ -388,7 +407,7 @@ function sparkling_scripts() {
 	 * Bootstrap's own JS still needs jQuery, but it belongs in the footer: it binds
 	 * its data-api handlers on ready, so nothing is lost by not blocking the head.
 	 */
-	wp_enqueue_script( 'sparkling-bootstrapjs', $template_uri . '/assets/js/vendor/bootstrap.min.js', array( 'jquery', 'sparkling-jquery-compat' ), '3.4.1-sparkling.1', true );
+	wp_enqueue_script( 'sparkling-bootstrapjs', $template_uri . '/assets/js/vendor/bootstrap.min.js', array( 'jquery', 'sparkling-jquery-compat' ), '3.4.1-sparkling.3', true );
 
 	if ( $sparkling_slider_active ) {
 		// Add slider JS only if is front page and slider is enabled
@@ -780,5 +799,3 @@ if ( ! function_exists( 'sparkling_modern_supports' ) ) {
 	}
 	add_action( 'after_setup_theme', 'sparkling_modern_supports', 20 );
 }
-
-require get_parent_theme_file_path( 'inc/showcase.php' );

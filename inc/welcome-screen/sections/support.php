@@ -5,6 +5,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 ?>
 
 <div class="feature-section three-col has-3-columns is-fullwidth">

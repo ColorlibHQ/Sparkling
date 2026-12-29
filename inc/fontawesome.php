@@ -23,6 +23,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Option holding the cached menu scan.
  */

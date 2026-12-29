@@ -7,6 +7,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Get our wp_nav_menu() fallback, wp_page_menu(), to show a home link.
  *
@@ -223,14 +225,19 @@ if ( ! function_exists( 'sparkling_call_for_action' ) ) :
 	 */
 	function sparkling_call_for_action() {
 		if ( is_front_page() && '' !== (string) of_get_option( 'w2f_cfa_text' ) ) {
+			// Without button text there was still an empty button, with no name for screen readers.
+			$has_button = '' !== trim( (string) of_get_option( 'w2f_cfa_button' ) );
+
 			echo '<div class="cfa">';
 			echo '<div class="container">';
-			echo '<div class="col-sm-8">';
+			echo '<div class="' . ( $has_button ? 'col-sm-8' : 'col-sm-12' ) . '">';
 			echo '<span class="cfa-text">' . esc_html( of_get_option( 'w2f_cfa_text' ) ) . '</span>';
 			echo '</div>';
-			echo '<div class="col-sm-4">';
-			echo '<a class="btn btn-lg cfa-button" href="' . esc_url( of_get_option( 'w2f_cfa_link' ) ) . '">' . esc_html( of_get_option( 'w2f_cfa_button' ) ) . '</a>';
-			echo '</div>';
+			if ( $has_button ) {
+				echo '<div class="col-sm-4">';
+				echo '<a class="btn btn-lg cfa-button" href="' . esc_url( of_get_option( 'w2f_cfa_link' ) ) . '">' . esc_html( of_get_option( 'w2f_cfa_button' ) ) . '</a>';
+				echo '</div>';
+			}
 			echo '</div>';
 			echo '</div>';
 		}
@@ -269,6 +276,7 @@ if ( ! function_exists( 'sparkling_featured_slider' ) ) :
 			 * could not initialise.
 			 */
 			if ( $query->have_posts() ) :
+				update_post_thumbnail_cache( $query );
 				echo '<div class="flexslider">';
 				echo '<ul class="slides">';
 
@@ -322,8 +330,9 @@ if ( ! function_exists( 'sparkling_featured_slider' ) ) :
 					if ( '' !== get_the_title() ) {
 						echo '<h2 class="entry-title">' . esc_html( get_the_title() ) . '</h2>';
 					}
-					if ( '' !== get_the_excerpt() ) {
-						echo '<div class="excerpt">' . esc_html( get_the_excerpt() ) . '</div>';
+					$excerpt = get_the_excerpt();
+					if ( '' !== $excerpt ) {
+						echo '<div class="excerpt">' . esc_html( $excerpt ) . '</div>';
 					}
 					echo '</div>';
 					echo $sparkling_slide_linked ? '</a></li>' : '</li>';
@@ -507,11 +516,10 @@ if ( ! function_exists( 'get_sparkling_theme_options' ) ) {
 			}
 		}
 		$sparkling_custom_css = of_get_option( 'custom_css' );
-		if ( $sparkling_custom_css ) {
+		if ( is_string( $sparkling_custom_css ) && $sparkling_custom_css ) {
 			/*
-			 * Legacy Options Framework CSS. sparkling_setup() migrates this into
-			 * core's Custom CSS and unsets it, so this only runs on sites that have
-			 * not loaded an admin page since upgrading.
+			 * Keep rendering legacy Options Framework CSS until a permitted
+			 * admin request successfully saves it to Additional CSS.
 			 *
 			 * html_entity_decode() used to run here, which turned an escaped
 			 * "</style><script>" back into live markup. Strip tags instead so the

@@ -7,6 +7,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Customize the PageNavi HTML before it is output to support bootstrap
  */

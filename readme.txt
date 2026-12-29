@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.7.2
+Stable tag: 2.7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, news, e-commerce, one-column, two-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-header, editor-style, featured-images, footer-widgets, full-width-template, post-formats, sticky-post, theme-options, block-styles, wide-blocks
@@ -106,8 +106,11 @@ Screenshot image
 
 == Changelog ==
 
-= 2.7.2 =
-* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+= 2.7.4 =
+* Preserve legacy CSS until it has been saved in Additional CSS.
+* Keep sticky menus reachable on small screens and prevent dropdowns from opening beyond the window. Restore comment and widget controls when another script removes the no-js class.
+* Improve the missing page template, protect internal files and avoid repeated image and excerpt work in the slider.
+* Keep Bootstrap menus and tooltips working with jQuery 4. Loading remote modal content now requires an explicit JavaScript option.
 
 = 2.7.1 =
 * Fixed keyboard focus reaching invisible slider links. Inactive slides are hidden from assistive technologies and their original tab order is restored when they become active.

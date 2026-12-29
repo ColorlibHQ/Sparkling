@@ -1,5 +1,7 @@
 <?php
 
+defined( 'ABSPATH' ) || exit;
+
 add_action( 'customize_register', 'sparkling_welcome_customize_register' );
 
 /**

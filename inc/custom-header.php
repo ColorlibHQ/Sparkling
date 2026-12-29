@@ -8,6 +8,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Setup the WordPress core custom header feature.
  *

@@ -6,6 +6,8 @@
  * @package sparkling
  */
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Add theme support for Infinite Scroll.
  * See: http://jetpack.me/support/infinite-scroll/

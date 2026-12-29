@@ -1,5 +1,7 @@
 <?php
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Sparkling Top Posts Widget
  * Sparkling Theme

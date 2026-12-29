@@ -8,6 +8,8 @@
  * on admin_enqueue_scripts. The theme adds no CSS of its own for this tab.
  */
 
+defined( 'ABSPATH' ) || exit;
+
 global $sparkling_recommended_plugins, $sparkling_welcome;
 
 $sparkling_can_install  = current_user_can( 'install_plugins' );
